@@ -50,6 +50,16 @@
  <g><use href="#log" transform="translate(430 465) rotate(30) scale(1.55 .9)"/><use href="#log" transform="translate(430 494) rotate(30) scale(1.55 .9)"/><use href="#log" transform="translate(430 523) rotate(30) scale(1.55 .9)"/></g>
  <g><use href="#log" transform="translate(800 681) rotate(-30) scale(1.55 .9)"/><use href="#log" transform="translate(800 710) rotate(-30) scale(1.55 .9)"/></g>
 </g>
+<!-- simple stone fire ring and crossed logs; flame itself is rendered dynamically from Room.fire -->
+<g transform="translate(800 465)">
+ <ellipse cx="0" cy="15" rx="86" ry="35" fill="#463d3a" opacity=".28"/>
+ <g fill="#78808b" stroke="#454e5a" stroke-width="5">
+  <ellipse cx="-55" cy="0" rx="22" ry="15"/><ellipse cx="-34" cy="-18" rx="22" ry="15"/><ellipse cx="0" cy="-25" rx="23" ry="15"/><ellipse cx="37" cy="-18" rx="22" ry="15"/><ellipse cx="57" cy="2" rx="22" ry="15"/><ellipse cx="36" cy="20" rx="22" ry="15"/><ellipse cx="0" cy="25" rx="23" ry="15"/><ellipse cx="-37" cy="20" rx="22" ry="15"/>
+ </g>
+ <g fill="#9ca7b4" opacity=".7"><path d="M-67 -3l10 -7 11 5-8 7z"/><path d="M-40 -22l10 -7 12 5-8 7z"/><path d="M-3 -30l10 -5 11 6-8 6z"/><path d="M33 -23l10 -6 11 7-9 6z"/></g>
+ <g stroke="#3b2923" stroke-width="10" stroke-linecap="round"><path d="M-34 9L31 -10"/><path d="M-28 -10L31 10"/></g>
+ <g stroke="#ad7448" stroke-width="5" stroke-linecap="round"><path d="M-31 6L28 -11"/><path d="M-25 -10L28 8"/></g>
+</g>
 <!-- snow on wall caps -->
 <g fill="url(#snowcap)" stroke="#b7cce4" stroke-width="4"><path d="M410 430L800 208 823 225 425 458Z"/><path d="M800 208L1192 430 1175 458 780 225Z"/><path d="M410 430L800 645 817 670 425 500Z"/><path d="M800 645L1192 430 1175 500 800 700Z"/></g>
 <!-- windows and simple door -->
