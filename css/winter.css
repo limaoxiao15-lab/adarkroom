@@ -1,0 +1,25 @@
+/* Winter cabin scene: only changes presentation, never game state. */
+#winterScene{display:none;position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#91a9cc}
+body.winter-room #winterScene{display:block}
+#winterScene .winter-art{position:absolute;inset:0;background:url('../img/winter-cabin.svg') center center/cover no-repeat}
+#winterScene canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#winterScene .winter-weather{z-index:2;opacity:.92}
+#winterScene .winter-effects{z-index:3}
+#winterScene .winter-vignette{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(25,42,76,.12),transparent 28%,transparent 72%,rgba(23,40,73,.13))}
+body.winter-room{background:#a8bddc;color:#172b43}
+body.winter-room #wrapper{position:relative;z-index:5;width:700px;padding:20px 0 0 220px;margin:0 auto;box-sizing:content-box}
+body.winter-room #content{height:700px;min-height:0;overflow:hidden}
+body.winter-room #outerSlider>div{width:700px;height:700px;overflow:hidden}
+body.winter-room #header{height:20px;padding-bottom:20px}
+body.winter-room #notifications{top:8px;left:0;width:205px;height:calc(100% - 30px);z-index:6;color:#20354a;text-shadow:0 1px rgba(255,255,255,.7)}
+body.winter-room #notifications .notification{background:rgba(239,247,253,.82);border:1px solid rgba(88,119,151,.48);border-radius:5px;padding:8px 10px;box-shadow:0 3px 12px rgba(28,53,82,.16);margin-bottom:8px;backdrop-filter:blur(4px)}
+body.winter-room #storesContainer{top:0;right:0;z-index:7}
+body.winter-room #stores,body.winter-room #weapons{background:rgba(235,244,251,.86);border:1px solid #718ba7;color:#1c3044;border-radius:5px;box-shadow:0 3px 12px rgba(28,53,82,.17);backdrop-filter:blur(5px)}
+body.winter-room #stores:before,body.winter-room #weapons:before{background:rgba(235,244,251,.94);color:#233c55}
+body.winter-room div.button{background:linear-gradient(#718aa9,#4f6888);border:1px solid #d5e5f2;color:#fff;border-radius:6px;box-shadow:0 2px 5px rgba(18,38,65,.24);text-shadow:0 1px 2px #34465c}
+body.winter-room div.button:hover{text-decoration:none;filter:brightness(1.08)}
+body.winter-room div.button.disabled{background:rgba(111,130,151,.65);color:#e0e8ef;border-color:#c1cfdd}
+body.winter-room .menu{color:#eef5fb;text-shadow:0 1px 3px #253b59}
+body.winter-room .menu span{background:rgba(29,49,76,.48);padding:4px 6px;border-radius:3px;margin-left:5px}
+body.winter-room .logo-icon>path{stroke:#edf5fc}
+@media(max-width:940px){body.winter-room #wrapper{width:700px;padding-left:220px;margin-left:0}body.winter-room #notifications{width:185px}}

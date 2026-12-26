@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7188bd"/><stop offset=".58" stop-color="#b7c9e8"/><stop offset="1" stop-color="#e8f0fb"/></linearGradient>
+ <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#f3f7ff"/><stop offset="1" stop-color="#b7c9e6"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#9a6847"/><stop offset=".48" stop-color="#70472f"/><stop offset="1" stop-color="#4a3027"/></linearGradient>
+ <linearGradient id="wood2" x2="0" y2="1"><stop stop-color="#b17c54"/><stop offset="1" stop-color="#65412e"/></linearGradient>
+ <linearGradient id="snowcap" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c7d8ef"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="15"/></filter>
+ <g id="pine">
+  <path d="M0 0l-12 -38 8 3 -18 -31 10 3 -20 -34 15 5 -18 -31 35 -44 35 44 -18 31 15 -5 -20 34 10 -3 -18 31 8 -3z" fill="#234d59" stroke="#183d4a" stroke-width="3"/>
+  <path d="M0 -175l-24 42 15 -5 -23 38 18 -5 -20 34 20 -6 -12 25h52l-12 -25 20 6 -20 -34 18 5 -23 -38 15 5z" fill="#316d79" stroke="#214b59" stroke-width="2"/>
+  <path d="M-23 -132l23 -43 23 43 -14 -5 17 30 -19 -5 13 24 -20 -6 -23 6 13 -24 -19 5 17 -30z" fill="#d9e8f6"/>
+  <path d="M-35 -93l13 7 8 -7 14 9 12 -8 14 9 13 -8 11 7 -7 22h-76z" fill="#f4f8ff"/>
+  <path d="M-29 -57l13 8 11 -7 15 9 14 -8 12 8 12 -6 -7 18h-72z" fill="#e9f2ff"/>
+  <path d="M-5 0v-33h10V0" fill="#604331"/>
+ </g>
+ <g id="log"><rect width="240" height="25" rx="11" fill="url(#wood)" stroke="#3d2924" stroke-width="3"/><path d="M12 8h200M35 18h130" stroke="#c18b5d" stroke-width="2" opacity=".5"/><ellipse cx="228" cy="12.5" rx="12" ry="12" fill="#b17c54" stroke="#4a3027" stroke-width="3"/><ellipse cx="228" cy="12.5" rx="6" ry="6" fill="none" stroke="#70472f" stroke-width="2"/></g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M0 500Q220 390 440 480T880 470T1260 430T1600 500V900H0Z" fill="url(#snow)"/>
+<g opacity=".45" fill="#fff"><circle cx="180" cy="100" r="2"/><circle cx="520" cy="70" r="3"/><circle cx="1290" cy="130" r="2"/><circle cx="1450" cy="320" r="3"/><circle cx="300" cy="290" r="2"/></g>
+<g opacity=".9">
+ <use href="#pine" transform="translate(230 500) scale(1.35)"/><use href="#pine" transform="translate(1380 430) scale(1.5)"/><use href="#pine" transform="translate(1480 700) scale(.9)"/><use href="#pine" transform="translate(120 760) scale(.8)"/><use href="#pine" transform="translate(1190 300) scale(.8)"/><use href="#pine" transform="translate(420 340) scale(.7)"/>
+</g>
+<g fill="#879dbb" stroke="#607b9d" stroke-width="5"><path d="M320 390q15 -65 70 -42 42 10 38 57l-25 28h-74z"/><path d="M1240 420q12 -58 62 -42 45 10 40 52l-20 25h-72z"/><path d="M1030 275q8 -40 44 -30 33 8 32 39l-20 18h-48z"/><path d="M500 690q12 -44 48 -32 28 9 25 38l-20 18h-48z"/></g>
+<g fill="#f3f7ff"><path d="M320 390q20 -46 68 -42 29 3 40 34-43 -14-108 8z"/><path d="M1240 420q20 -40 62 -42 25 4 40 29-48 -10-102 13z"/><path d="M1030 275q15 -28 44 -30 23 2 32 25-34 -8-76 5z"/></g>
+<ellipse cx="800" cy="688" rx="440" ry="100" fill="#536d91" opacity=".25" filter="url(#shadow)"/>
+<!-- snowfield path and scattered tracks -->
+<path d="M0 760Q260 690 420 740T820 735T1200 700T1600 750V900H0Z" fill="#edf4ff" opacity=".62"/>
+<g fill="#a9bddb" opacity=".7"><ellipse cx="390" cy="720" rx="8" ry="4"/><ellipse cx="415" cy="735" rx="9" ry="4"/><ellipse cx="438" cy="748" rx="7" ry="4"/><ellipse cx="1180" cy="680" rx="8" ry="4"/><ellipse cx="1205" cy="694" rx="8" ry="4"/></g>
+<!-- cabin shadow and diamond floor -->
+<path d="M800 230L1190 445 800 675 410 445Z" fill="#5c718e" opacity=".28"/>
+<path d="M800 225L1175 438 800 655 425 438Z" fill="#694a38" stroke="#3c302c" stroke-width="10"/>
+<path d="M800 246L1142 440 800 628 458 440Z" fill="#a8754e" stroke="#533b31" stroke-width="8"/>
+<g stroke="#68482f" stroke-width="4" opacity=".85">
+ <path d="M800 246L800 628M458 440L1142 440M515 472L858 277M572 505L916 310M629 537L972 343M686 570L1028 375M743 602L1085 408"/>
+ <path d="M800 246L458 440M800 246L1142 440M800 628L458 440M800 628L1142 440" opacity=".4"/>
+</g>
+<!-- rear left and rear right raised log walls, stacked one log at a time -->
+<g>
+ <path d="M425 438L800 225L800 365L425 575Z" fill="#68442f" stroke="#3d2d28" stroke-width="7"/>
+ <path d="M800 225L1175 438L1175 575L800 365Z" fill="#754a32" stroke="#3d2d28" stroke-width="7"/>
+ <g><use href="#log" transform="translate(438 425) rotate(-29.6) scale(1.55 .82)"/><use href="#log" transform="translate(438 451) rotate(-29.6) scale(1.55 .82)"/><use href="#log" transform="translate(438 477) rotate(-29.6) scale(1.55 .82)"/><use href="#log" transform="translate(438 503) rotate(-29.6) scale(1.55 .82)"/><use href="#log" transform="translate(438 529) rotate(-29.6) scale(1.55 .82)"/></g>
+ <g><use href="#log" transform="translate(800 225) rotate(29.6) scale(1.55 .82)"/><use href="#log" transform="translate(800 251) rotate(29.6) scale(1.55 .82)"/><use href="#log" transform="translate(800 277) rotate(29.6) scale(1.55 .82)"/><use href="#log" transform="translate(800 303) rotate(29.6) scale(1.55 .82)"/><use href="#log" transform="translate(800 329) rotate(29.6) scale(1.55 .82)"/></g>
+</g>
+<!-- front low walls framing the open room -->
+<g>
+ <path d="M425 438L800 655L800 735L425 520Z" fill="#704831" stroke="#3e2d27" stroke-width="8"/>
+ <path d="M800 655L1175 438L1175 520L800 735Z" fill="#795035" stroke="#3e2d27" stroke-width="8"/>
+ <g><use href="#log" transform="translate(430 465) rotate(30) scale(1.55 .9)"/><use href="#log" transform="translate(430 494) rotate(30) scale(1.55 .9)"/><use href="#log" transform="translate(430 523) rotate(30) scale(1.55 .9)"/></g>
+ <g><use href="#log" transform="translate(800 681) rotate(-30) scale(1.55 .9)"/><use href="#log" transform="translate(800 710) rotate(-30) scale(1.55 .9)"/></g>
+</g>
+<!-- simple stone fire ring and crossed logs; flame itself is rendered dynamically from Room.fire -->
+<g transform="translate(800 465)">
+ <ellipse cx="0" cy="15" rx="86" ry="35" fill="#463d3a" opacity=".28"/>
+ <g fill="#78808b" stroke="#454e5a" stroke-width="5">
+  <ellipse cx="-55" cy="0" rx="22" ry="15"/><ellipse cx="-34" cy="-18" rx="22" ry="15"/><ellipse cx="0" cy="-25" rx="23" ry="15"/><ellipse cx="37" cy="-18" rx="22" ry="15"/><ellipse cx="57" cy="2" rx="22" ry="15"/><ellipse cx="36" cy="20" rx="22" ry="15"/><ellipse cx="0" cy="25" rx="23" ry="15"/><ellipse cx="-37" cy="20" rx="22" ry="15"/>
+ </g>
+ <g fill="#9ca7b4" opacity=".7"><path d="M-67 -3l10 -7 11 5-8 7z"/><path d="M-40 -22l10 -7 12 5-8 7z"/><path d="M-3 -30l10 -5 11 6-8 6z"/><path d="M33 -23l10 -6 11 7-9 6z"/></g>
+ <g stroke="#3b2923" stroke-width="10" stroke-linecap="round"><path d="M-34 9L31 -10"/><path d="M-28 -10L31 10"/></g>
+ <g stroke="#ad7448" stroke-width="5" stroke-linecap="round"><path d="M-31 6L28 -11"/><path d="M-25 -10L28 8"/></g>
+</g>
+<!-- snow on wall caps -->
+<g fill="url(#snowcap)" stroke="#b7cce4" stroke-width="4"><path d="M410 430L800 208 823 225 425 458Z"/><path d="M800 208L1192 430 1175 458 780 225Z"/><path d="M410 430L800 645 817 670 425 500Z"/><path d="M800 645L1192 430 1175 500 800 700Z"/></g>
+<!-- windows and simple door -->
+<g stroke="#4b3027" stroke-width="9" fill="#91b5d4"><rect x="585" y="368" width="65" height="72"/><path d="M617 368v72M585 404h65" stroke="#754b31" stroke-width="7"/><rect x="1012" y="369" width="65" height="72"/><path d="M1044 369v72M1012 405h65" stroke="#754b31" stroke-width="7"/></g>
+<rect x="846" y="565" width="80" height="118" rx="4" fill="#573a2b" stroke="#342923" stroke-width="8"/><path d="M860 580v90M910 580v90" stroke="#9a6945" stroke-width="5"/><circle cx="908" cy="625" r="5" fill="#e7bd73"/>
+<!-- chimney -->
+<path d="M1000 200l76 43v-96l-76 -43z" fill="#66758d" stroke="#39485e" stroke-width="7"/><path d="M1000 104l76 43-28 18-77-43z" fill="#eaf3ff" stroke="#c1d4e9" stroke-width="6"/><path d="M1008 130l60 34M1008 161l60 34" stroke="#8e9db2" stroke-width="5"/>
+<!-- stacked firewood to the side -->
+<g transform="translate(1245 580) rotate(20)"><use href="#log" transform="scale(.7)"/><use href="#log" transform="translate(8 -18) scale(.7)"/><use href="#log" transform="translate(16 -36) scale(.7)"/></g>
+<!-- foreground snow banks -->
+<g fill="#f7faff" opacity=".8"><ellipse cx="430" cy="550" rx="70" ry="18"/><ellipse cx="1160" cy="550" rx="65" ry="16"/><ellipse cx="800" cy="740" rx="170" ry="24"/></g>
+</svg>
